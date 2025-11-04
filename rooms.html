@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Tiranga - Rooms</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- css file  -->
+   <link rel="stylesheet" href="style.css">
+   
+  <style>
+    body { font-family: Arial, sans-serif; }
+    .room-card img {
+      height: 220px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Hotel Tiranga</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="rooms.html">Rooms</a></li>
+        <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Rooms Section -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Our Rooms</h2>
+    <div class="row g-4">
+
+      <!-- Single Room -->
+      <div class="col-md-3">
+        <div class="card room-card shadow-sm">
+          <img src="https://www.bing.com/th/id/OIP.Q2KGeED36DurIX1XlhD2_QHaEK?w=240&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2" class="card-img-top" alt="Single Room">
+          <div class="card-body">
+            <h5 class="card-title">Single Room</h5>
+            <p class="card-text">Perfect for solo travelers. Includes free Wi-Fi and breakfast.</p>
+            <p><strong>$80 / night</strong></p>
+            <a href="booking.html" class="btn btn-primary">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Double Room -->
+      <div class="col-md-3">
+        <div class="card room-card shadow-sm">
+          <img src="https://cdn.traveltripper.io/site-assets/512_855_12327/media/2018-02-27-075849/large_superior-double-2.jpg" class="card-img-top" alt="Double Room">
+          <div class="card-body">
+            <h5 class="card-title">Double Room</h5>
+            <p class="card-text">Spacious and comfortable for two guests with all amenities.</p>
+            <p><strong>$120 / night</strong></p>
+            <a href="booking.html" class="btn btn-primary">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Deluxe Room -->
+      <div class="col-md-3">
+        <div class="card room-card shadow-sm">
+          <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde" class="card-img-top" alt="Deluxe Room">
+          <div class="card-body">
+            <h5 class="card-title">Deluxe Room</h5>
+            <p class="card-text">Luxury interiors with city view, king-size bed & free minibar.</p>
+            <p><strong>$180 / night</strong></p>
+            <a href="booking.html" class="btn btn-primary">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Suite Room -->
+      <div class="col-md-3">
+        <div class="card room-card shadow-sm">
+          <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304" class="card-img-top" alt="Suite Room">
+          <div class="card-body">
+            <h5 class="card-title">Suite</h5>
+            <p class="card-text">Ultimate luxury with living room, Jacuzzi & premium service.</p>
+            <p><strong>$250 / night</strong></p>
+            <a href="booking.html" class="btn btn-primary">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-3">
+  <p>&copy; 2025 kadiwal | All Rights Reserved</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
